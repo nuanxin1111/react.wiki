@@ -68,7 +68,7 @@ mongo
 2016-01-25T17:03:35.560+0800 I CONTROL [initandlisten] ** We suggest setting it to 'never'
 ```
 就是允许 hugepage 可以动态分配，而不是系统启动时预先分配
-关闭方法,在root用户下执行,不可用sudo：
+关闭方法:(在root用户下执行,不可用sudo)
 ```
 echo never > /sys/kernel/mm/transparent_hugepage/enabled
 echo never> /sys/kernel/mm/transparent_hugepage/defrag
